@@ -1,0 +1,8 @@
+url: https://github.com/Mvyvn/dsh-jlink
+name: Mvyvn/dsh-jlink
+category: dev
+icon: https://raw.githubusercontent.com/Mvyvn/dsh-jlink/main/artwork/icon-192.png
+tarball: https://github.com/Mvyvn/dsh-jlink/releases/download/v1.1.1/mvyvn-dsh-jlink-1.1.1.tgz
+description:
+  en: Select a J-Link probe per DSH Web session on Linux and pass its USB serial number or LAN endpoint to the agent without reserving the probe. LAN access requires the optional Windows Bridge (preview).
+  zh: 在 Linux 版 DSH Web 中按会话选择 J-Link 探针，将 USB 序列号或局域网地址提供给 AI，不独占探针。局域网模式需另装 Windows Bridge（预览版）。
